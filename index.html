@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Match</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Memory Match</h1>
+    <p class="sub">Flip two cards. Match every pair in as few moves as you can.</p>
+  </header>
+
+  <div class="bar">
+    <div class="levels" role="group" aria-label="Difficulty">
+      <button data-level="easy">Easy · 6 pairs</button>
+      <button data-level="normal" class="active">Normal · 8 pairs</button>
+      <button data-level="hard">Hard · 12 pairs</button>
+    </div>
+    <button id="restart">Restart</button>
+  </div>
+
+  <div class="stats" aria-live="polite">
+    <span>Moves <strong id="moves">0</strong></span>
+    <span>Pairs <strong id="pairs">0 / 8</strong></span>
+    <span>Time <strong id="time">0:00</strong></span>
+    <span>Best <strong id="best">—</strong></span>
+  </div>
+
+  <div id="board" class="board" role="grid" aria-label="Cards"></div>
+  <p id="message" class="message" aria-live="polite"></p>
+  <footer>Keyboard: Tab to a card, Enter or Space to flip it. Works offline, no account, best scores stay in your browser.</footer>
+</main>
+<script src="game-logic.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
